@@ -1,0 +1,27 @@
+edges: connected classes / not realisable / minimal forbidden
+  1: 1 / 0 / 0
+  2: 1 / 0 / 0
+  3: 3 / 0 / 0
+  4: 10 / 0 / 0
+  5: 37 / 1 / 1
+  6: 209 / 6 / 3
+  7: 1513 / 39 / 2
+  8: 14843 / 356 / 11
+minimal forbidden configurations (n vertices; edges; F7?; sparse = every k edges span >= k+2 vertices?):
+  m=5 n=7 F7=yes sparse=yes : abc adg beg cfg def
+  m=6 n=9 F7=no sparse=yes : abc ade bfg chi dfh egi
+  m=6 n=8 F7=no sparse=yes : abg ach bdh ceg dfg efh
+  m=6 n=7 F7=no sparse=no : ade afg bdf beg cdg cef
+  m=7 n=10 F7=no sparse=yes : abc ade bfh cgi dfj egj hij
+  m=7 n=9 F7=no sparse=yes : ade bfg chi dfh dgi efi egh
+  m=8 n=10 F7=no sparse=yes : abc agh bgi cgj def dhi ehj fij
+  m=8 n=9 F7=no sparse=no : abd ace bfg chi dfh dgi efi egh
+  m=8 n=9 F7=no sparse=no : abd aef beg cdh cfi dgi ehi fgh
+  m=8 n=10 F7=no sparse=yes : abd agh bgi cef cgj dhj ehi fij
+  m=8 n=9 F7=no sparse=no : abe aci bgi cfh dfg dhi efi egh
+  m=8 n=10 F7=no sparse=yes : abi acj bdj cdi efi egj fhj ghi
+  m=8 n=9 F7=no sparse=no : abi aef beg cdi cfh dgh ehi fgi
+  m=8 n=9 F7=no sparse=no : abi aeg bfg ceh cfi dei dfh ghi
+  m=8 n=9 F7=no sparse=no : adf aeg bde bgh cdi cfh ehi fgi
+  m=8 n=9 F7=no sparse=no : aef agi beg bhi cei cfh dfi dgh
+  m=8 n=10 F7=no sparse=yes : aef bej cgj dgh dij ehi fgi fhj

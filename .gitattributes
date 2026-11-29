@@ -1,2 +1,2 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Preserve the frozen evidence files and their original SHA-256 hashes.
+* -text

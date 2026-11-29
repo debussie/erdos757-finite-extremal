@@ -1,0 +1,42 @@
+reference: n=8 m=6: tau=2: 1, tau=3: 5  (0.0s)
+  tau=2: peel 1 classes, reference 1 classes, identical sets: True  (0.0s)
+  tau=3: peel 5 classes, reference 5 classes, identical sets: True  (0.0s)
+VALIDATION PASSED
+reference: n=9 m=7: tau=2: 1, tau=3: 40  (0.0s)
+  tau=2: peel 1 classes, reference 1 classes, identical sets: True  (0.0s)
+  tau=3: peel 40 classes, reference 40 classes, identical sets: True  (0.0s)
+  tau=4: peel 0 classes, reference 0 classes, identical sets: True  (0.0s)
+VALIDATION PASSED
+reference: n=10 m=8: tau=2: 2, tau=3: 286, tau=4: 98  (0.2s)
+  tau=3: peel 286 classes, reference 286 classes, identical sets: True  (0.2s)
+  tau=4: peel 98 classes, reference 98 classes, identical sets: True  (0.1s)
+VALIDATION PASSED
+reference: n=10 m=7: tau=2: 6, tau=3: 196, tau=4: 7  (0.1s)
+  tau=3: peel 196 classes, reference 196 classes, identical sets: True  (0.2s)
+  tau=4: peel 7 classes, reference 7 classes, identical sets: True  (0.0s)
+VALIDATION PASSED
+reference: n=11 m=9: tau=2: 2, tau=3: 1679, tau=4: 4072, tau=5: 1  (2.1s)
+  tau=4: peel 4072 classes, reference 4072 classes, identical sets: True  (1.1s)
+  tau=5: peel 1 classes, reference 1 classes, identical sets: True  (0.0s)
+VALIDATION PASSED
+reference: n=9 m=9: tau=3: 7, tau=4: 5  (0.1s)
+  tau=3: peel 7 classes, reference 7 classes, identical sets: True  (0.1s)
+  tau=4: peel 5 classes, reference 5 classes, identical sets: True  (0.0s)
+VALIDATION PASSED
+reference: n=9 m=12: tau=5: 1  (0.1s)
+  tau=4: peel 0 classes, reference 0 classes, identical sets: True  (0.0s)
+  tau=5: peel 1 classes, reference 1 classes, identical sets: True  (0.0s)
+  tau=6: peel 0 classes, reference 0 classes, identical sets: True  (0.0s)
+  tau=7: peel 0 classes, reference 0 classes, identical sets: True  (0.0s)
+VALIDATION PASSED
+reference: n=12 m=10: tau=2: 2, tau=3: 7788, tau=4: 105854, tau=5: 329  (35.2s)
+  tau=5: peel 329 classes, reference 329 classes, identical sets: True  (0.5s)
+VALIDATION PASSED
+reference: n=11 m=10: tau=3: 924, tau=4: 10697, tau=5: 2  (4.8s)
+  tau=4: peel 10697 classes, reference 10697 classes, identical sets: True  (2.4s)
+  tau=5: peel 2 classes, reference 2 classes, identical sets: True  (0.0s)
+VALIDATION PASSED
+reference: n=10 m=10: tau=3: 31, tau=4: 301  (0.5s)
+  tau=4: peel 301 classes, reference 301 classes, identical sets: True  (0.3s)
+  tau=5: peel 0 classes, reference 0 classes, identical sets: True  (0.0s)
+VALIDATION PASSED

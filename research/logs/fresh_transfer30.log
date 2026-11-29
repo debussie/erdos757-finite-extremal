@@ -1,0 +1,14 @@
+quadruples: {5: 756, 6: 26649} AP count: 28
+transition M (columns/outgoing and rows/incoming masks 0..6):
+4 5 5 5 5 6 6
+4 5 5 5 4 5 5
+4 5 5 5 4 5 5
+4 5 5 5 4 5 5
+4 5 5 5 5 6 6
+4 5 5 5 4 5 5
+4 5 5 5 4 5 5
+after copy 1 : [6, 7, 7, 7, 6, 7, 7]
+after copy 2 : [11, 12, 12, 12, 11, 12, 12]
+after copy 3 : [16, 17, 17, 17, 16, 17, 17]
+PASS f(30)<=17 by explicit construction and finite transfer calculation.
+Ma–Tang Lemma 2.4 + Henning–Yeo Theorem 5.3 give f(30)>=(9*30+6+16)//17=17.

@@ -1,0 +1,9 @@
+7 hypergraphs, labelling search 0.1s
+SUMMARY graph 0: n=16 m=14 search nodes 172 realisable labellings 0  sparse=0
+SUMMARY graph 1: n=16 m=14 search nodes 1519 realisable labellings 0  sparse=0
+SUMMARY graph 2: n=16 m=14 search nodes 2143 realisable labellings 0  sparse=0
+SUMMARY graph 3: n=16 m=14 search nodes 2179 realisable labellings 0  sparse=0
+SUMMARY graph 4: n=16 m=14 search nodes 2203 realisable labellings 0  sparse=0
+SUMMARY graph 5: n=16 m=14 search nodes 1132 realisable labellings 0  sparse=0
+SUMMARY graph 6: n=16 m=14 search nodes 176 realisable labellings 0  sparse=0
+RESULT n=16 h=9: 7 abstract hypergraphs, 0 realisable; 0 rigid sets up to affine equivalence; 0 non-rigid labellings; written to data/sets_16_h9.txt

@@ -1,0 +1,18 @@
+01/17 n=7 m=5: forbidden; all 5 one-edge deletions literal-verified; 0.009s
+02/17 n=9 m=6: forbidden; all 6 one-edge deletions literal-verified; 0.041s
+03/17 n=8 m=6: forbidden; all 6 one-edge deletions literal-verified; 0.023s
+04/17 n=7 m=6: forbidden; all 6 one-edge deletions literal-verified; 0.010s
+05/17 n=9 m=7: forbidden; all 7 one-edge deletions literal-verified; 0.056s
+06/17 n=10 m=7: forbidden; all 7 one-edge deletions literal-verified; 0.094s
+07/17 n=10 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.128s
+08/17 n=10 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.103s
+09/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.064s
+10/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.059s
+11/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.046s
+12/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.053s
+13/17 n=10 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.096s
+14/17 n=10 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.102s
+15/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.043s
+16/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.053s
+17/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.046s
+ALL 17 PASSED; total 1.040s

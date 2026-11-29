@@ -1,0 +1,12 @@
+n=16
+H0: m=14 degrees 3333333333222222 F7=no NOT sparse: 6 edges on 7 vertices
+H1: m=14 degrees 3333333333333111 F7=no NOT sparse: 12 edges on 13 vertices
+H2: m=14 degrees 3333333333333111 F7=no NOT sparse: 12 edges on 13 vertices
+H3: m=14 degrees 3333333333333111 F7=no NOT sparse: 12 edges on 13 vertices
+H4: m=14 degrees 3333333333333111 F7=no NOT sparse: 12 edges on 13 vertices
+H5: m=14 degrees 3333333333333111 F7=no NOT sparse: 12 edges on 13 vertices
+H6: m=14 degrees 3333333333222222 F7=no NOT sparse: 6 edges on 7 vertices
+n=18
+H0: m=16 degrees 333333333333222222 F7=no NOT sparse: 8 edges on 9 vertices
+H1: m=16 degrees 333333333333222222 F7=no NOT sparse: 8 edges on 9 vertices
+H2: m=16 degrees 333333333333222222 F7=no NOT sparse: 8 edges on 9 vertices

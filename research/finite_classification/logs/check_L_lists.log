@@ -1,0 +1,7 @@
+M=5 E=0 nu<=0: 1 classes, sum of M!/|Aut| = 1, labelled count = 1: equal
+M=6 E=0 nu<=0: 1 classes, sum of M!/|Aut| = 1, labelled count = 1: equal
+M=7 E=3 nu<=1: 2 classes, sum of M!/|Aut| = 175, labelled count = 175: equal
+M=8 E=6 nu<=2: 10 classes, sum of M!/|Aut| = 24430, labelled count = 24430: equal
+M=8 E=7 nu<=2: 1 classes, sum of M!/|Aut| = 1680, labelled count = 1680: equal
+M=9 E=10 nu<=3: 7 classes, sum of M!/|Aut| = 279720, labelled count = 279720: equal
+ALL LISTS COMPLETE

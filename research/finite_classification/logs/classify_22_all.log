@@ -1,0 +1,62 @@
+type (3, 3, 3), m=20: |E(L)|=14: 1 bottom graphs (extras 0)
+    L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4), (5, 6), (5, 7), (5, 8), (6, 7), (6, 8), (7, 9), (8, 9)]: nodes per level: 1 3 3 0; stars tested 64; solutions 0; isomorphism classes 0
+type (3, 3, 3), m=20: 1 bottoms, 0 classes (per bottom, summed), 7.5s
+type (5, 3, 3, 3), m=20: |E(L)|=0: 1 bottom graphs (extras 0)
+    L=[]: nodes per level: 1 0 0 0 0; stars tested 90; solutions 0; isomorphism classes 0
+type (5, 3, 3, 3), m=20: 1 bottoms, 0 classes (per bottom, summed), 0.0s
+type (4, 4, 3, 3), m=20: |E(L)|=0: 1 bottom graphs (extras 0)
+    L=[]: nodes per level: 1 0 0 0 0; stars tested 90; solutions 0; isomorphism classes 0
+type (4, 4, 3, 3), m=20: 1 bottoms, 0 classes (per bottom, summed), 0.0s
+type (4, 3, 3, 3), m=20: |E(L)|=3: 2 bottom graphs (extras 0)
+    L=[(0, 1), (0, 2), (0, 3)]: nodes per level: 1 2 0 0 0; stars tested 152; solutions 0; isomorphism classes 0
+    L=[(0, 1), (0, 2), (1, 2)]: nodes per level: 1 4 0 0 0; stars tested 601; solutions 0; isomorphism classes 0
+type (4, 3, 3, 3), m=20: 2 bottoms, 0 classes (per bottom, summed), 0.2s
+type (3, 3, 3, 3), m=20: |E(L)|=6: 10 bottom graphs (extras 0)
+    L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)]: nodes per level: 1 6 0 0 0; stars tested 1075; solutions 0; isomorphism classes 0
+    L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4)]: nodes per level: 1 39 4 0 0; stars tested 1818; solutions 0; isomorphism classes 0
+    L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 4), (3, 4)]: nodes per level: 1 79 5 0 0; stars tested 2398; solutions 0; isomorphism classes 0
+    L=[(0, 1), (0, 2), (0, 3), (1, 2), (3, 4), (3, 5)]: nodes per level: 1 41 1 0 0; stars tested 1252; solutions 0; isomorphism classes 0
+    L=[(0, 1), (0, 2), (0, 3), (1, 4), (2, 4), (3, 4)]: nodes per level: 1 13 2 0 0; stars tested 484; solutions 0; isomorphism classes 0
+    L=[(0, 1), (0, 2), (0, 3), (1, 4), (2, 4), (4, 5)]: nodes per level: 1 13 1 0 0; stars tested 357; solutions 0; isomorphism classes 0
+    L=[(0, 1), (0, 2), (0, 3), (1, 4), (4, 5), (4, 6)]: nodes per level: 1 5 2 0 0; stars tested 234; solutions 0; isomorphism classes 0
+    L=[(0, 1), (0, 2), (0, 3), (4, 5), (4, 6), (4, 7)]: nodes per level: 1 2 3 0 0; stars tested 230; solutions 0; isomorphism classes 0
+    L=[(0, 1), (0, 2), (0, 3), (4, 5), (4, 6), (5, 6)]: nodes per level: 1 14 13 0 0; stars tested 1432; solutions 0; isomorphism classes 0
+    L=[(0, 1), (0, 2), (1, 2), (3, 4), (3, 5), (4, 5)]: nodes per level: 1 19 18 0 0; stars tested 2494; solutions 0; isomorphism classes 0
+type (3, 3, 3, 3), m=20: |E(L)|=7: 1 bottom graphs (extras 1)
+    L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4)]: nodes per level: 1 34 6 2 0; stars tested 1420; solutions 0; isomorphism classes 0
+type (3, 3, 3, 3), m=20: 11 bottoms, 0 classes (per bottom, summed), 3.0s
+type (3, 3, 3, 3, 3), m=20: |E(L)|=0: 1 bottom graphs (extras 2)
+    L=[]: nodes per level: 1 7 95 10 1 0; stars tested 11378; solutions 0; isomorphism classes 0
+type (3, 3, 3, 3, 3), m=20: 1 bottoms, 0 classes (per bottom, summed), 3.1s
+RESULT n=22 m=20 tau=10: 0 isomorphism classes (13.9s)
+type (4, 3, 3, 3), m=19: |E(L)|=0: 1 bottom graphs (extras 0)
+    L=[]: nodes per level: 1 0 0 0 0; stars tested 90; solutions 0; isomorphism classes 0
+type (4, 3, 3, 3), m=19: 1 bottoms, 0 classes (per bottom, summed), 0.0s
+type (3, 3, 3, 3), m=19: |E(L)|=3: 2 bottom graphs (extras 0)
+    L=[(0, 1), (0, 2), (0, 3)]: nodes per level: 1 2 0 0 0; stars tested 152; solutions 0; isomorphism classes 0
+    L=[(0, 1), (0, 2), (1, 2)]: nodes per level: 1 4 0 0 0; stars tested 601; solutions 0; isomorphism classes 0
+type (3, 3, 3, 3), m=19: 2 bottoms, 0 classes (per bottom, summed), 0.1s
+RESULT n=22 m=19 tau=10: 0 isomorphism classes (0.1s)
+type (3, 3, 3, 3), m=18: |E(L)|=0: 1 bottom graphs (extras 0)
+    L=[]: nodes per level: 1 0 0 0 0; stars tested 90; solutions 0; isomorphism classes 0
+type (3, 3, 3, 3), m=18: 1 bottoms, 0 classes (per bottom, summed), 0.0s
+RESULT n=22 m=18 tau=10: 0 isomorphism classes (0.0s)
+m=17: no peel type survives the counting bound
+m=16: no peel type survives the counting bound
+m=15: no peel type survives the counting bound
+m=14: no peel type survives the counting bound
+m=13: no peel type survives the counting bound
+m=12: no peel type survives the counting bound
+m=11: no peel type survives the counting bound
+m=10: no peel type survives the counting bound
+m=9: no peel type survives the counting bound
+m=8: no peel type survives the counting bound
+m=7: no peel type survives the counting bound
+m=6: no peel type survives the counting bound
+m=5: no peel type survives the counting bound
+m=4: no peel type survives the counting bound
+m=3: no peel type survives the counting bound
+m=2: no peel type survives the counting bound
+m=1: no peel type survives the counting bound
+m=0: no peel type survives the counting bound
+TOTAL n=22 tau=10 m<=20: 0 isomorphism classes written to data/H_22_tau10.txt

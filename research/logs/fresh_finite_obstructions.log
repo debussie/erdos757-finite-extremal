@@ -1,0 +1,14 @@
+n=16 survivor 1: 6 edges on 7 vertices
+n=16 survivor 2: 12 edges on 13 vertices
+n=16 survivor 3: 12 edges on 13 vertices
+n=16 survivor 4: 12 edges on 13 vertices
+n=16 survivor 5: 12 edges on 13 vertices
+n=16 survivor 6: 12 edges on 13 vertices
+n=16 survivor 7: 6 edges on 7 vertices
+PASS n=16: 7 abstract classes; all excluded by AP sparsity (or empty list)
+n=18 survivor 1: 8 edges on 9 vertices
+n=18 survivor 2: 8 edges on 9 vertices
+n=18 survivor 3: 8 edges on 9 vertices
+PASS n=18: 3 abstract classes; all excluded by AP sparsity (or empty list)
+PASS n=20: 0 abstract classes; all excluded by AP sparsity (or empty list)
+PASS n=22: 0 abstract classes; all excluded by AP sparsity (or empty list)

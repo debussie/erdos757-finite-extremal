@@ -1,0 +1,52 @@
+quadruples: {5: 756, 6: 26649} AP count: 28
+transition M (columns/outgoing and rows/incoming masks 0..6):
+4 5 5 5 5 6 6
+4 5 5 5 4 5 5
+4 5 5 5 4 5 5
+4 5 5 5 4 5 5
+4 5 5 5 5 6 6
+4 5 5 5 4 5 5
+4 5 5 5 4 5 5
+after copy 1 : [6, 7, 7, 7, 6, 7, 7]
+after copy 2 : [11, 12, 12, 12, 11, 12, 12]
+after copy 3 : [16, 17, 17, 17, 16, 17, 17]
+PASS f(30)<=17 by explicit construction and finite transfer calculation.
+Ma–Tang Lemma 2.4 + Henning–Yeo Theorem 5.3 give f(30)>=(9*30+6+16)//17=17.
+literal distance search size 18 count 0 DFS nodes 1065121
+literal distance search size 17 count 24638 DFS nodes 2273206
+witness 1153776 1745456 2094959 2100464 2103779 2109071 2110268 2113040 2124065 2153612 2168060 2229464 2233076 2366720 3106320 5088448 10176896 
+witnesses/witness_n16_h10.txt: n=16  (4,5)-set: yes  h=10  Sidon subset: 0 43 60 68 79 109 475 559 622 664
+witnesses/witness_n18_h11.txt: n=18  (4,5)-set: yes  h=11  Sidon subset: 0 43 60 68 79 109 797 893 977 1001 1421
+witnesses/witness_n20_h12.txt: n=20  (4,5)-set: yes  h=12  Sidon subset: 0 136 200 243 246 298 323 528 3169 3253 3316 3358
+witnesses/witness_n22_h13.txt: n=22  (4,5)-set: yes  h=13  Sidon subset: 0 136 200 243 246 298 323 528 3169 3409 3619 3679 4729
+witnesses/witness_n30_h17.txt: n=30  (4,5)-set: yes  h=17  Sidon subset: 0 562096 1094608 1153776 1987460 2077760 2086139 2094077 2094959 2100464 2109071 2110268 2113040 2153612 2225852 2366720 5088448
+Literal positive certificates checked: 16215
+m=1 generated=1 exact catalogue match; positive=1 negative=0 minimal candidates=0
+m=2 generated=1 exact catalogue match; positive=1 negative=0 minimal candidates=0
+m=3 generated=3 exact catalogue match; positive=3 negative=0 minimal candidates=0
+m=4 generated=10 exact catalogue match; positive=10 negative=0 minimal candidates=0
+m=5 generated=37 exact catalogue match; positive=36 negative=1 minimal candidates=1
+m=6 generated=209 exact catalogue match; positive=203 negative=6 minimal candidates=3
+m=7 generated=1513 exact catalogue match; positive=1474 negative=39 minimal candidates=2
+m=8 generated=14843 exact catalogue match; positive=14487 negative=356 minimal candidates=11
+CATALOGUE AND POSITIVE CERTIFICATES PASS; minimal negative candidates still require exact obstruction test.
+01/17 n=7 m=5: forbidden; all 5 one-edge deletions literal-verified; 0.009s
+02/17 n=9 m=6: forbidden; all 6 one-edge deletions literal-verified; 0.045s
+03/17 n=8 m=6: forbidden; all 6 one-edge deletions literal-verified; 0.025s
+04/17 n=7 m=6: forbidden; all 6 one-edge deletions literal-verified; 0.010s
+05/17 n=9 m=7: forbidden; all 7 one-edge deletions literal-verified; 0.058s
+06/17 n=10 m=7: forbidden; all 7 one-edge deletions literal-verified; 0.091s
+07/17 n=10 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.123s
+08/17 n=10 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.105s
+09/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.063s
+10/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.056s
+11/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.045s
+12/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.053s
+13/17 n=10 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.095s
+14/17 n=10 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.096s
+15/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.041s
+16/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.050s
+17/17 n=9 m=8: forbidden; all 8 one-edge deletions literal-verified; 0.050s
+ALL 17 PASSED; total 1.025s
+
+CORE CHECKS PASSED

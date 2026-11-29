@@ -1,0 +1,4 @@
+Python 3.13.5
+g++ (Debian 14.2.0-19) 14.2.0
+Linux 6.18.57 x86_64
+Optional historical audit dependencies: numpy 2.3.5 scipy 1.17.0 networkx 3.6.1

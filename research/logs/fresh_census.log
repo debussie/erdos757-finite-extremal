@@ -1,0 +1,10 @@
+Literal positive certificates checked: 16215
+m=1 generated=1 exact catalogue match; positive=1 negative=0 minimal candidates=0
+m=2 generated=1 exact catalogue match; positive=1 negative=0 minimal candidates=0
+m=3 generated=3 exact catalogue match; positive=3 negative=0 minimal candidates=0
+m=4 generated=10 exact catalogue match; positive=10 negative=0 minimal candidates=0
+m=5 generated=37 exact catalogue match; positive=36 negative=1 minimal candidates=1
+m=6 generated=209 exact catalogue match; positive=203 negative=6 minimal candidates=3
+m=7 generated=1513 exact catalogue match; positive=1474 negative=39 minimal candidates=2
+m=8 generated=14843 exact catalogue match; positive=14487 negative=356 minimal candidates=11
+CATALOGUE AND POSITIVE CERTIFICATES PASS; minimal negative candidates still require exact obstruction test.

@@ -1,0 +1,30 @@
+target n=22 m=20 tau=10 (alpha=12); peel types that survive the counting bound:
+  degrees (3, 3, 3): bottom has 11 edges, L has 11 vertices, 14..14 edges, nu(L) <= 4; vertices outside all bottom edges: 0+(|E(L)|-14)
+  degrees (5, 3, 3, 3): bottom has 6 edges, L has 6 vertices, 0..0 edges, nu(L) <= 0; vertices outside all bottom edges: 0+(|E(L)|-0)
+  degrees (4, 4, 3, 3): bottom has 6 edges, L has 6 vertices, 0..0 edges, nu(L) <= 0; vertices outside all bottom edges: 0+(|E(L)|-0)
+  degrees (4, 3, 3, 3): bottom has 7 edges, L has 7 vertices, 3..3 edges, nu(L) <= 1; vertices outside all bottom edges: 0+(|E(L)|-3)
+  degrees (3, 3, 3, 3): bottom has 8 edges, L has 8 vertices, 6..7 edges, nu(L) <= 2; vertices outside all bottom edges: 0+(|E(L)|-6)
+  degrees (3, 3, 3, 3, 3): bottom has 5 edges, L has 5 vertices, 0..0 edges, nu(L) <= 0; vertices outside all bottom edges: 2+(|E(L)|-0)
+target n=22 m=19 tau=10 (alpha=12); peel types that survive the counting bound:
+  degrees (4, 3, 3, 3): bottom has 6 edges, L has 6 vertices, 0..0 edges, nu(L) <= 0; vertices outside all bottom edges: 0+(|E(L)|-0)
+  degrees (3, 3, 3, 3): bottom has 7 edges, L has 7 vertices, 3..3 edges, nu(L) <= 1; vertices outside all bottom edges: 0+(|E(L)|-3)
+target n=22 m=18 tau=10 (alpha=12); peel types that survive the counting bound:
+  degrees (3, 3, 3, 3): bottom has 6 edges, L has 6 vertices, 0..0 edges, nu(L) <= 0; vertices outside all bottom edges: 0+(|E(L)|-0)
+target n=22 m=17 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=16 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=15 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=14 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=13 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=12 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=11 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=10 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=9 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=8 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=7 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=6 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=5 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=4 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=3 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=2 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=1 tau=10 (alpha=12); peel types that survive the counting bound:
+target n=22 m=0 tau=10 (alpha=12); peel types that survive the counting bound:

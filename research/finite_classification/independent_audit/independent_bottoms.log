@@ -1,0 +1,17 @@
+{'M': 4, 'matching_bound': 0, 'edge_count': 0, 'classes': 1, 'templates': 1, 'labelled_template_completions': 1}
+{'M': 5, 'matching_bound': 0, 'edge_count': 0, 'classes': 1, 'templates': 1, 'labelled_template_completions': 1}
+{'M': 5, 'matching_bound': 1, 'edge_count': 2, 'classes': 1, 'templates': 2, 'labelled_template_completions': 7}
+{'M': 5, 'matching_bound': 1, 'edge_count': 3, 'classes': 2, 'templates': 2, 'labelled_template_completions': 5}
+{'M': 6, 'matching_bound': 0, 'edge_count': 0, 'classes': 1, 'templates': 1, 'labelled_template_completions': 1}
+{'M': 6, 'matching_bound': 1, 'edge_count': 2, 'classes': 1, 'templates': 2, 'labelled_template_completions': 11}
+{'M': 6, 'matching_bound': 1, 'edge_count': 3, 'classes': 2, 'templates': 2, 'labelled_template_completions': 11}
+{'M': 7, 'matching_bound': 1, 'edge_count': 3, 'classes': 2, 'templates': 2, 'labelled_template_completions': 21}
+{'M': 7, 'matching_bound': 2, 'edge_count': 6, 'classes': 9, 'templates': 7, 'labelled_template_completions': 125}
+{'M': 7, 'matching_bound': 2, 'edge_count': 7, 'classes': 1, 'templates': 1, 'labelled_template_completions': 1}
+{'M': 8, 'matching_bound': 2, 'edge_count': 6, 'classes': 10, 'templates': 7, 'labelled_template_completions': 440}
+{'M': 8, 'matching_bound': 2, 'edge_count': 7, 'classes': 1, 'templates': 1, 'labelled_template_completions': 1}
+{'M': 8, 'matching_bound': 3, 'edge_count': 10, 'classes': 6, 'templates': 6, 'labelled_template_completions': 6}
+{'M': 9, 'matching_bound': 3, 'edge_count': 10, 'classes': 7, 'templates': 6, 'labelled_template_completions': 9}
+{'M': 10, 'matching_bound': 4, 'edge_count': 14, 'classes': 1, 'templates': 1, 'labelled_template_completions': 1}
+{'M': 11, 'matching_bound': 4, 'edge_count': 14, 'classes': 1, 'templates': 1, 'labelled_template_completions': 1}
+seconds 1.492374801999972

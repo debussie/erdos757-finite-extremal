@@ -1,0 +1,48 @@
+== n=22
+type (3, 3, 3) m=20: bottoms 1 / 1; counts on all intermediate levels identical
+type (3, 3, 3, 3) m=18: bottoms 1 / 1; counts on all intermediate levels identical
+type (3, 3, 3, 3) m=19: bottoms 2 / 2; counts on all intermediate levels identical
+type (3, 3, 3, 3) m=20: bottoms 11 / 11; counts on all intermediate levels identical
+type (3, 3, 3, 3, 3) m=20: bottoms 1 / 1; counts on all intermediate levels identical
+type (4, 3, 3, 3) m=19: bottoms 1 / 1; counts on all intermediate levels identical
+type (4, 3, 3, 3) m=20: bottoms 2 / 2; counts on all intermediate levels identical
+type (4, 4, 3, 3) m=20: bottoms 1 / 1; counts on all intermediate levels identical
+type (5, 3, 3, 3) m=20: bottoms 1 / 1; counts on all intermediate levels identical
+21 bottoms compared: ALL IDENTICAL
+== n=20
+type (3, 3, 3) m=17: bottoms 1 / 1; counts on all intermediate levels identical
+type (3, 3, 3) m=18: bottoms 7 / 7; counts on all intermediate levels identical
+type (3, 3, 3, 3) m=17: bottoms 1 / 1; counts on all intermediate levels identical
+type (3, 3, 3, 3) m=18: bottoms 3 / 3; counts on all intermediate levels identical
+type (4, 3, 3) m=18: bottoms 1 / 1; counts on all intermediate levels identical
+type (4, 3, 3, 3) m=18: bottoms 1 / 1; counts on all intermediate levels identical
+14 bottoms compared: ALL IDENTICAL
+== n=18
+type (3, 3) m=16: bottoms 1 / 1; counts on all intermediate levels identical
+type (3, 3, 3) m=14: bottoms 1 / 1; counts on all intermediate levels identical
+type (3, 3, 3) m=15: bottoms 2 / 2; counts on all intermediate levels identical
+type (3, 3, 3) m=16: bottoms 10 / 10; counts on all intermediate levels identical
+type (3, 3, 3, 3) m=16: bottoms 1 / 1; counts on all intermediate levels identical
+type (4, 3, 3) m=15: bottoms 1 / 1; counts on all intermediate levels identical
+type (4, 3, 3) m=16: bottoms 2 / 2; counts on all intermediate levels identical
+type (4, 4, 3) m=16: bottoms 1 / 1; counts on all intermediate levels identical
+type (5, 3, 3) m=16: bottoms 1 / 1; counts on all intermediate levels identical
+20 bottoms compared: ALL IDENTICAL
+== n=16
+type (3, 3) m=13: bottoms 1 / 1; counts on all intermediate levels identical
+type (3, 3) m=14: bottoms 6 / 6; counts on all intermediate levels identical
+type (3, 3, 3) m=13: bottoms 1 / 1; counts on all intermediate levels identical
+type (3, 3, 3) m=14: bottoms 3 / 3; counts on all intermediate levels identical
+type (4, 3) m=14: bottoms 1 / 1; counts on all intermediate levels identical
+type (4, 3, 3) m=14: bottoms 1 / 1; counts on all intermediate levels identical
+13 bottoms compared: ALL IDENTICAL
+== n=14
+type (3, 3) m=10: bottoms 1 / 1; counts on all intermediate levels identical
+type (3, 3) m=11: bottoms 2 / 2; counts on all intermediate levels identical
+type (3, 3) m=12: bottoms 8 / 8; counts on all intermediate levels identical
+type (3, 3, 3) m=12: bottoms 1 / 1; counts on all intermediate levels identical
+type (4, 3) m=11: bottoms 1 / 1; counts on all intermediate levels identical
+type (4, 3) m=12: bottoms 2 / 2; counts on all intermediate levels identical
+type (4, 4) m=12: bottoms 1 / 1; counts on all intermediate levels identical
+type (5, 3) m=12: bottoms 1 / 1; counts on all intermediate levels identical
+17 bottoms compared: ALL IDENTICAL

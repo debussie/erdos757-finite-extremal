@@ -1,0 +1,35 @@
+N 16 tau 7 rows 6
+{'m': 13, 'degrees': (3, 3), 'bottom_edges': 7, 'max_matching': 2, 'min_L_edges': 7, 'max_L_edges': 7, 'minimum_isolates': 0}
+{'m': 13, 'degrees': (3, 3, 3), 'bottom_edges': 4, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 1}
+{'m': 14, 'degrees': (3, 3), 'bottom_edges': 8, 'max_matching': 3, 'min_L_edges': 10, 'max_L_edges': 10, 'minimum_isolates': 0}
+{'m': 14, 'degrees': (4, 3), 'bottom_edges': 7, 'max_matching': 2, 'min_L_edges': 7, 'max_L_edges': 7, 'minimum_isolates': 0}
+{'m': 14, 'degrees': (3, 3, 3), 'bottom_edges': 5, 'max_matching': 1, 'min_L_edges': 2, 'max_L_edges': 3, 'minimum_isolates': 0}
+{'m': 14, 'degrees': (4, 3, 3), 'bottom_edges': 4, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 1}
+N 18 tau 8 rows 9
+{'m': 14, 'degrees': (3, 3, 3), 'bottom_edges': 5, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 0}
+{'m': 15, 'degrees': (3, 3, 3), 'bottom_edges': 6, 'max_matching': 1, 'min_L_edges': 3, 'max_L_edges': 3, 'minimum_isolates': 0}
+{'m': 15, 'degrees': (4, 3, 3), 'bottom_edges': 5, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 0}
+{'m': 16, 'degrees': (3, 3), 'bottom_edges': 10, 'max_matching': 4, 'min_L_edges': 14, 'max_L_edges': 14, 'minimum_isolates': 0}
+{'m': 16, 'degrees': (3, 3, 3), 'bottom_edges': 7, 'max_matching': 2, 'min_L_edges': 6, 'max_L_edges': 7, 'minimum_isolates': 0}
+{'m': 16, 'degrees': (4, 3, 3), 'bottom_edges': 6, 'max_matching': 1, 'min_L_edges': 3, 'max_L_edges': 3, 'minimum_isolates': 0}
+{'m': 16, 'degrees': (4, 4, 3), 'bottom_edges': 5, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 0}
+{'m': 16, 'degrees': (5, 3, 3), 'bottom_edges': 5, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 0}
+{'m': 16, 'degrees': (3, 3, 3, 3), 'bottom_edges': 4, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 2}
+N 20 tau 9 rows 6
+{'m': 17, 'degrees': (3, 3, 3), 'bottom_edges': 8, 'max_matching': 2, 'min_L_edges': 7, 'max_L_edges': 7, 'minimum_isolates': 0}
+{'m': 17, 'degrees': (3, 3, 3, 3), 'bottom_edges': 5, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 1}
+{'m': 18, 'degrees': (3, 3, 3), 'bottom_edges': 9, 'max_matching': 3, 'min_L_edges': 10, 'max_L_edges': 10, 'minimum_isolates': 0}
+{'m': 18, 'degrees': (4, 3, 3), 'bottom_edges': 8, 'max_matching': 2, 'min_L_edges': 7, 'max_L_edges': 7, 'minimum_isolates': 0}
+{'m': 18, 'degrees': (3, 3, 3, 3), 'bottom_edges': 6, 'max_matching': 1, 'min_L_edges': 2, 'max_L_edges': 3, 'minimum_isolates': 0}
+{'m': 18, 'degrees': (4, 3, 3, 3), 'bottom_edges': 5, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 1}
+N 22 tau 10 rows 9
+{'m': 18, 'degrees': (3, 3, 3, 3), 'bottom_edges': 6, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 0}
+{'m': 19, 'degrees': (3, 3, 3, 3), 'bottom_edges': 7, 'max_matching': 1, 'min_L_edges': 3, 'max_L_edges': 3, 'minimum_isolates': 0}
+{'m': 19, 'degrees': (4, 3, 3, 3), 'bottom_edges': 6, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 0}
+{'m': 20, 'degrees': (3, 3, 3), 'bottom_edges': 11, 'max_matching': 4, 'min_L_edges': 14, 'max_L_edges': 14, 'minimum_isolates': 0}
+{'m': 20, 'degrees': (3, 3, 3, 3), 'bottom_edges': 8, 'max_matching': 2, 'min_L_edges': 6, 'max_L_edges': 7, 'minimum_isolates': 0}
+{'m': 20, 'degrees': (4, 3, 3, 3), 'bottom_edges': 7, 'max_matching': 1, 'min_L_edges': 3, 'max_L_edges': 3, 'minimum_isolates': 0}
+{'m': 20, 'degrees': (4, 4, 3, 3), 'bottom_edges': 6, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 0}
+{'m': 20, 'degrees': (5, 3, 3, 3), 'bottom_edges': 6, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 0}
+{'m': 20, 'degrees': (3, 3, 3, 3, 3), 'bottom_edges': 5, 'max_matching': 0, 'min_L_edges': 0, 'max_L_edges': 0, 'minimum_isolates': 2}
+M11_nu4 [{'s': 0, 'upper': 14, 'partitions': [(1, 5, 5)]}, {'s': 1, 'upper': 13, 'partitions': [(1, 1, 1, 7), (1, 1, 3, 5)]}, {'s': 2, 'upper': 13, 'partitions': [(1, 1, 1, 1, 5)]}, {'s': 3, 'upper': 12, 'partitions': [(1, 1, 1, 1, 1, 3)]}, {'s': 4, 'upper': 12, 'partitions': [(1, 1, 1, 1, 1, 1, 1)]}]

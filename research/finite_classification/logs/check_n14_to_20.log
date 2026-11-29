@@ -1,0 +1,76 @@
+type (4, 3, 3) m=18 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4)]: non-isomorphic hypergraphs per level: 1 2 0 0; final with tau=9: 0
+   [L-graphs M=9 E=10 nu<=3: 7 classes, orbit count 279720 = labelled count 279720]
+type (3, 3, 3) m=18 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4), (4, 5), (5, 6), (5, 7)]: non-isomorphic hypergraphs per level: 1 6 0 0; final with tau=9: 0
+type (3, 3, 3) m=18 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4), (5, 6), (5, 7), (5, 8)]: non-isomorphic hypergraphs per level: 1 4 4 0; final with tau=9: 0
+type (3, 3, 3) m=18 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4), (5, 6), (5, 7), (6, 7)]: non-isomorphic hypergraphs per level: 1 16 8 0; final with tau=9: 0
+type (3, 3, 3) m=18 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 5), (4, 5), (4, 6), (5, 6)]: non-isomorphic hypergraphs per level: 1 23 1 0; final with tau=9: 0
+type (3, 3, 3) m=18 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 4), (2, 5), (3, 4), (3, 5), (4, 6), (5, 6)]: non-isomorphic hypergraphs per level: 1 25 0 0; final with tau=9: 0
+type (3, 3, 3) m=18 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 4), (2, 5), (3, 4), (3, 6), (4, 6), (5, 6)]: non-isomorphic hypergraphs per level: 1 34 1 0; final with tau=9: 0
+type (3, 3, 3) m=18 L=[(0, 1), (0, 2), (0, 3), (1, 4), (1, 5), (2, 4), (2, 5), (3, 4), (3, 6), (5, 6)]: non-isomorphic hypergraphs per level: 1 5 0 0; final with tau=9: 0
+type (4, 3, 3, 3) m=18 L=[]: non-isomorphic hypergraphs per level: 1 1 1 0 0; final with tau=9: 0
+type (3, 3, 3, 3) m=18 L=[(0, 1), (0, 2)]: non-isomorphic hypergraphs per level: 1 25 135 4 0; final with tau=9: 0
+type (3, 3, 3, 3) m=18 L=[(0, 1), (0, 2), (1, 2)]: non-isomorphic hypergraphs per level: 1 25 133 8 0; final with tau=9: 0
+type (3, 3, 3, 3) m=18 L=[(0, 1), (0, 2), (0, 3)]: non-isomorphic hypergraphs per level: 1 17 110 6 0; final with tau=9: 0
+RESULT (second implementation) n=20 m=18 tau=9: 0 hypergraphs  (99s)
+type (3, 3, 3) m=17 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4)]: non-isomorphic hypergraphs per level: 1 2 0 0; final with tau=9: 0
+type (3, 3, 3, 3) m=17 L=[]: non-isomorphic hypergraphs per level: 1 1 1 0 0; final with tau=9: 0
+RESULT (second implementation) n=20 m=17 tau=9: 0 hypergraphs  (7s)
+   [L-graphs M=10 E=14 nu<=4: 1 classes, orbit count 113400 = labelled count 113400]
+type (3, 3) m=16 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4), (5, 6), (5, 7), (5, 8), (6, 7), (6, 8), (7, 9), (8, 9)]: non-isomorphic hypergraphs per level: 1 3 3; final with tau=8: 3
+type (5, 3, 3) m=16 L=[]: non-isomorphic hypergraphs per level: 1 0 0 0; final with tau=8: 0
+type (4, 4, 3) m=16 L=[]: non-isomorphic hypergraphs per level: 1 0 0 0; final with tau=8: 0
+type (4, 3, 3) m=16 L=[(0, 1), (0, 2), (1, 2)]: non-isomorphic hypergraphs per level: 1 4 0 0; final with tau=8: 0
+type (4, 3, 3) m=16 L=[(0, 1), (0, 2), (0, 3)]: non-isomorphic hypergraphs per level: 1 2 0 0; final with tau=8: 0
+type (3, 3, 3) m=16 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)]: non-isomorphic hypergraphs per level: 1 6 0 0; final with tau=8: 0
+type (3, 3, 3) m=16 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4)]: non-isomorphic hypergraphs per level: 1 39 4 0; final with tau=8: 0
+type (3, 3, 3) m=16 L=[(0, 1), (0, 2), (0, 3), (1, 4), (2, 4), (3, 4)]: non-isomorphic hypergraphs per level: 1 13 2 0; final with tau=8: 0
+type (3, 3, 3) m=16 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 4), (3, 4)]: non-isomorphic hypergraphs per level: 1 79 5 0; final with tau=8: 0
+type (3, 3, 3) m=16 L=[(0, 1), (0, 2), (0, 3), (1, 4), (2, 4), (4, 5)]: non-isomorphic hypergraphs per level: 1 13 1 0; final with tau=8: 0
+type (3, 3, 3) m=16 L=[(0, 1), (0, 2), (0, 3), (1, 2), (3, 4), (3, 5)]: non-isomorphic hypergraphs per level: 1 41 1 0; final with tau=8: 0
+type (3, 3, 3) m=16 L=[(0, 1), (0, 2), (1, 2), (3, 4), (3, 5), (4, 5)]: non-isomorphic hypergraphs per level: 1 19 12 0; final with tau=8: 0
+type (3, 3, 3) m=16 L=[(0, 1), (0, 2), (0, 3), (1, 4), (4, 5), (4, 6)]: non-isomorphic hypergraphs per level: 1 5 2 0; final with tau=8: 0
+type (3, 3, 3) m=16 L=[(0, 1), (0, 2), (0, 3), (4, 5), (4, 6), (5, 6)]: non-isomorphic hypergraphs per level: 1 11 7 0; final with tau=8: 0
+type (3, 3, 3) m=16 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4)]: non-isomorphic hypergraphs per level: 1 34 6 2; final with tau=8: 2
+type (3, 3, 3, 3) m=16 L=[]: non-isomorphic hypergraphs per level: 1 7 95 10 1; final with tau=8: 1
+RESULT (second implementation) n=18 m=16 tau=8: 3 hypergraphs  (591s)
+type (4, 3, 3) m=15 L=[]: non-isomorphic hypergraphs per level: 1 0 0 0; final with tau=8: 0
+type (3, 3, 3) m=15 L=[(0, 1), (0, 2), (1, 2)]: non-isomorphic hypergraphs per level: 1 4 0 0; final with tau=8: 0
+type (3, 3, 3) m=15 L=[(0, 1), (0, 2), (0, 3)]: non-isomorphic hypergraphs per level: 1 2 0 0; final with tau=8: 0
+RESULT (second implementation) n=18 m=15 tau=8: 0 hypergraphs  (0s)
+type (3, 3, 3) m=14 L=[]: non-isomorphic hypergraphs per level: 1 0 0 0; final with tau=8: 0
+RESULT (second implementation) n=18 m=14 tau=8: 0 hypergraphs  (0s)
+type (4, 3) m=14 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4)]: non-isomorphic hypergraphs per level: 1 2 0; final with tau=7: 0
+type (3, 3) m=14 L=[(0, 1), (0, 2), (0, 3), (1, 4), (1, 5), (2, 4), (2, 5), (3, 4), (3, 6), (5, 6)]: non-isomorphic hypergraphs per level: 1 5 0; final with tau=7: 0
+type (3, 3) m=14 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 4), (2, 5), (3, 4), (3, 5), (4, 6), (5, 6)]: non-isomorphic hypergraphs per level: 1 25 0; final with tau=7: 0
+type (3, 3) m=14 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 4), (2, 5), (3, 4), (3, 6), (4, 6), (5, 6)]: non-isomorphic hypergraphs per level: 1 34 1; final with tau=7: 1
+type (3, 3) m=14 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 5), (4, 5), (4, 6), (5, 6)]: non-isomorphic hypergraphs per level: 1 23 1; final with tau=7: 1
+type (3, 3) m=14 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4), (4, 5), (5, 6), (5, 7)]: non-isomorphic hypergraphs per level: 1 6 0; final with tau=7: 0
+type (3, 3) m=14 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4), (5, 6), (5, 7), (6, 7)]: non-isomorphic hypergraphs per level: 1 13 2; final with tau=7: 2
+type (4, 3, 3) m=14 L=[]: non-isomorphic hypergraphs per level: 1 1 1 0; final with tau=7: 0
+type (3, 3, 3) m=14 L=[(0, 1), (0, 2)]: non-isomorphic hypergraphs per level: 1 25 135 4; final with tau=7: 4
+type (3, 3, 3) m=14 L=[(0, 1), (0, 2), (1, 2)]: non-isomorphic hypergraphs per level: 1 25 130 5; final with tau=7: 5
+type (3, 3, 3) m=14 L=[(0, 1), (0, 2), (0, 3)]: non-isomorphic hypergraphs per level: 1 16 107 4; final with tau=7: 4
+RESULT (second implementation) n=16 m=14 tau=7: 7 hypergraphs  (99s)
+type (3, 3) m=13 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4)]: non-isomorphic hypergraphs per level: 1 2 0; final with tau=7: 0
+type (3, 3, 3) m=13 L=[]: non-isomorphic hypergraphs per level: 1 1 1 0; final with tau=7: 0
+RESULT (second implementation) n=16 m=13 tau=7: 0 hypergraphs  (1s)
+type (5, 3) m=12 L=[]: non-isomorphic hypergraphs per level: 1 0 0; final with tau=6: 0
+type (4, 4) m=12 L=[]: non-isomorphic hypergraphs per level: 1 1 12; final with tau=6: 12
+type (4, 3) m=12 L=[(0, 1), (0, 2), (1, 2)]: non-isomorphic hypergraphs per level: 1 4 34; final with tau=6: 34
+type (4, 3) m=12 L=[(0, 1), (0, 2), (0, 3)]: non-isomorphic hypergraphs per level: 1 2 25; final with tau=6: 25
+type (3, 3) m=12 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)]: non-isomorphic hypergraphs per level: 1 6 0; final with tau=6: 0
+type (3, 3) m=12 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4)]: non-isomorphic hypergraphs per level: 1 38 4; final with tau=6: 4
+type (3, 3) m=12 L=[(0, 1), (0, 2), (0, 3), (1, 4), (2, 4), (3, 4)]: non-isomorphic hypergraphs per level: 1 13 2; final with tau=6: 2
+type (3, 3) m=12 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 4), (3, 4)]: non-isomorphic hypergraphs per level: 1 74 5; final with tau=6: 5
+type (3, 3) m=12 L=[(0, 1), (0, 2), (0, 3), (1, 4), (2, 4), (4, 5)]: non-isomorphic hypergraphs per level: 1 13 1; final with tau=6: 1
+type (3, 3) m=12 L=[(0, 1), (0, 2), (0, 3), (1, 2), (3, 4), (3, 5)]: non-isomorphic hypergraphs per level: 1 35 0; final with tau=6: 0
+type (3, 3) m=12 L=[(0, 1), (0, 2), (1, 2), (3, 4), (3, 5), (4, 5)]: non-isomorphic hypergraphs per level: 1 16 3; final with tau=6: 3
+type (3, 3) m=12 L=[(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 4), (3, 4)]: non-isomorphic hypergraphs per level: 1 32 1; final with tau=6: 1
+type (3, 3, 3) m=12 L=[]: non-isomorphic hypergraphs per level: 1 6 87 6; final with tau=6: 6
+RESULT (second implementation) n=14 m=12 tau=6: 61 hypergraphs  (15s)
+type (4, 3) m=11 L=[]: non-isomorphic hypergraphs per level: 1 0 0; final with tau=6: 0
+type (3, 3) m=11 L=[(0, 1), (0, 2), (1, 2)]: non-isomorphic hypergraphs per level: 1 4 0; final with tau=6: 0
+type (3, 3) m=11 L=[(0, 1), (0, 2), (0, 3)]: non-isomorphic hypergraphs per level: 1 2 0; final with tau=6: 0
+RESULT (second implementation) n=14 m=11 tau=6: 0 hypergraphs  (0s)
+type (3, 3) m=10 L=[]: non-isomorphic hypergraphs per level: 1 0 0; final with tau=6: 0
+RESULT (second implementation) n=14 m=10 tau=6: 0 hypergraphs  (0s)

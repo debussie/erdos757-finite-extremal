@@ -1,0 +1,21 @@
+PASS all type rows n 16 tau 7 edge counts checked 15
+PASS all type rows n 18 tau 8 edge counts checked 17
+PASS all type rows n 20 tau 9 edge counts checked 19
+PASS all type rows n 22 tau 10 edge counts checked 21
+PASS bottom list M 4 matching<= 0 edges 0 classes 1
+PASS bottom list M 5 matching<= 0 edges 0 classes 1
+PASS bottom list M 5 matching<= 1 edges 2 classes 1
+PASS bottom list M 5 matching<= 1 edges 3 classes 2
+PASS bottom list M 6 matching<= 0 edges 0 classes 1
+PASS bottom list M 6 matching<= 1 edges 2 classes 1
+PASS bottom list M 6 matching<= 1 edges 3 classes 2
+PASS bottom list M 7 matching<= 1 edges 3 classes 2
+PASS bottom list M 7 matching<= 2 edges 6 classes 9
+PASS bottom list M 7 matching<= 2 edges 7 classes 1
+PASS bottom list M 8 matching<= 2 edges 6 classes 10
+PASS bottom list M 8 matching<= 2 edges 7 classes 1
+PASS bottom list M 8 matching<= 3 edges 10 classes 6
+PASS bottom list M 9 matching<= 3 edges 10 classes 7
+PASS bottom list M 10 matching<= 4 edges 14 classes 1
+PASS bottom list M 11 matching<= 4 edges 14 classes 1
+PASS: all 16 needed bottom lists agree up to explicit adjacency-preserving isomorphism

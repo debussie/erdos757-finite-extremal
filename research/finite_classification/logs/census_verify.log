@@ -1,0 +1,8 @@
+(a) realisable configurations: 16215, each certified by an explicit (4,5)-set (written to data/census_certificates.txt)
+(b1) configurations with <= 6 edges re-decided by the exact Python program: 261, agreement 261
+(b2) minimal forbidden configurations re-decided by the exact Python program: 17, found realisable: 0
+CENSUS VERIFIED
+
+real	0m17.876s
+user	0m17.580s
+sys	0m0.090s

@@ -1,0 +1,5 @@
+witnesses/witness_n16_h10.txt: n=16  (4,5)-set: yes  h=10  Sidon subset: 0 43 60 68 79 109 475 559 622 664
+witnesses/witness_n18_h11.txt: n=18  (4,5)-set: yes  h=11  Sidon subset: 0 43 60 68 79 109 797 893 977 1001 1421
+witnesses/witness_n20_h12.txt: n=20  (4,5)-set: yes  h=12  Sidon subset: 0 136 200 243 246 298 323 528 3169 3253 3316 3358
+witnesses/witness_n22_h13.txt: n=22  (4,5)-set: yes  h=13  Sidon subset: 0 136 200 243 246 298 323 528 3169 3409 3619 3679 4729
+witnesses/witness_n30_h17.txt: n=30  (4,5)-set: yes  h=17  Sidon subset: 0 562096 1094608 1153776 1987460 2077760 2086139 2094077 2094959 2100464 2109071 2110268 2113040 2153612 2225852 2366720 5088448

@@ -1,0 +1,17 @@
+n=9 m=7 tau=3: second implementation 32 F7-free classes, reference 32
+n=9 m=7 tau=4: second implementation 0 F7-free classes, reference 0
+VALIDATION PASSED
+n=10 m=8 tau=4: second implementation 77 F7-free classes, reference 77
+VALIDATION PASSED
+n=11 m=9 tau=5: second implementation 0 F7-free classes, reference 0
+VALIDATION PASSED
+n=11 m=10 tau=5: second implementation 0 F7-free classes, reference 0
+VALIDATION PASSED
+n=10 m=7 tau=3: second implementation 180 F7-free classes, reference 180
+n=10 m=7 tau=4: second implementation 6 F7-free classes, reference 6
+VALIDATION PASSED
+n=12 m=10 tau=5: second implementation 228 F7-free classes, reference 228
+VALIDATION PASSED
+n=9 m=9 tau=3: second implementation 3 F7-free classes, reference 3
+n=9 m=9 tau=4: second implementation 1 F7-free classes, reference 1
+VALIDATION PASSED

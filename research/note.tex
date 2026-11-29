@@ -1,0 +1,179 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,microtype}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[colorlinks=true,linkcolor=black,urlcolor=blue,citecolor=black]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\AP}{\mathrm{AP}}
+\title{Finite Extremal Values and Forbidden Configurations\\for Erd\H{o}s Problem 757}
+\author{Kenny Choi\\\small Research direction and coordination; AI-assisted investigation}
+\date{28 November 2026\\\small Technical note, version 1.0 (unrefereed; for author review)}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $f(n)$ be the minimum, over all $n$-point $(4,5)$-sets of real numbers, of the maximum size of a Sidon subset. We verify $f(30)=17$ by an explicit construction and the published transversal bound of Henning and Yeo. We also reproduce computer-assisted determinations $f(16)=10$, $f(18)=11$, $f(20)=12$ and $f(22)=13$. These imply that any construction of density strictly below $5/9$ requires at least 29 points. We give an integer diameter bound for saturated progression hypergraphs and a complete catalogue of 17 minimal forbidden linear three-uniform configurations with at most eight edges, supported by independent enumeration, explicit positive witnesses and exact rational obstructions. The latter catalogue is a subhypergraph, not induced-subhypergraph, classification. No improvement on the reported asymptotic upper bound $5/9$ is claimed. The accompanying source, data and logs document an AI-assisted research and cross-model verification workflow; no human peer review or priority claim is asserted.
+\end{abstract}
+
+\section{Setting and prior results}
+A finite $A\subset\mathbb R$ is a $(4,5)$-set if the six positive distances among any four distinct points assume at least five values. A Sidon subset is one with all positive pairwise distances distinct. Write $h(A)$ for its largest possible size, and $f(n)=\min_{|A|=n}h(A)$ over $(4,5)$-sets. The optimal density is $c_*=\inf_n f(n)/n$; Ma and Tang proved that it is also the limit and obtained $9/17\le c_*\le4/7$ \cite{MT}. An October 2026 online construction reports $c_*\le5/9$ \cite{October}; we use this as the construction benchmark, not as a new result of this note.
+
+Following Gy\'arf\'as and Lehel \cite{GL} and Ma--Tang \cite{MT}, let $H(A)$ be the 3-uniform hypergraph of three-term arithmetic progressions (APs) of $A$. It is linear (any two edges meet in at most one vertex), avoids the five-edge configuration $F_7=\{012,034,056,135,246\}$, and has $m\le n-2$ edges when $n\ge2$. The midpoints of distinct progressions are distinct. In particular, every $k$ edges span at least $k+2$ vertices, by applying the midpoint count to the union of those edges. A Sidon subset is exactly an independent set of $H(A)$. With $\tau$ the minimum transversal size, $h=n-\tau$. The inequality of Henning--Yeo \cite{HY}, quoted as Theorem 5.3 in \cite{MT}, yields
+\begin{equation}\label{eq:hy}
+17\tau\le 5n+3m,\qquad f(n)\ge \left\lceil\frac{9n+6}{17}\right\rceil\quad(n\ge2).
+\end{equation}
+The bound in this form is already recorded in the optimization-constants database \cite{Tao}. We use the published theorem without reproving it.
+
+\section{An explicit extremal set of size 30}
+\begin{theorem}\label{thm:30}
+$f(30)=17$. In particular, $c_*\le17/30$, a finite construction below $4/7$, but not below $5/9$.
+\end{theorem}
+\begin{proof}
+The lower bound $f(30)\ge17$ follows from \eqref{eq:hy}. Define
+\[
+G=\{0,19,37,38,39,55,59,71,80,105,172,344\},
+\quad \phi(x)=80-\frac{21x}{172}.
+\]
+Let $A=172^2(G\cup\phi(G)\cup\phi^2(G))$. Its explicit sorted coordinates are
+\begin{equation*}
+\begin{array}{rrrrr}
+0&562096&1094608&1124192&1153776\\
+1627120&1745456&1987460&2077760&2086139\\
+2094077&2094518&2094959&2100464&2102015\\
+2103779&2109071&2110268&2113040&2124065\\
+2153612&2168060&2225852&2229464&2233076\\
+2298092&2366720&3106320&5088448&10176896
+\end{array}
+\end{equation*}
+Exact evaluation of all $\binom{30}{4}=27{,}405$ four-subsets gives 756 with five distances and 26,649 with six. Thus $A$ is a $(4,5)$-set. The file \texttt{verification/verify30.py} checks these counts directly. It also confirms all 28 APs lie in individual copies of $G$.
+
+There is a small independent-set calculation. The two ordered interfaces of $G$ are $L=(0,172,344)$ and $R=(80,59,38)=\phi(L)$. Consecutive copies intersect in exactly the corresponding AP, and the first and last copies are disjoint. For masks $s,t\in\{0,\ldots,6\}$ of the three positions, let $M_{s,t}$ be the maximum of $|I\setminus L|$ over Sidon subsets $I\subseteq G$ with incoming and outgoing masks $s,t$. The mask 7 cannot occur since each interface is an AP. Exhausting the $2^{12}$ subsets of $G$ by the literal distance test gives Table~\ref{tab:transfer}. Initialize $v_0(s)=\operatorname{popcount}(s)$ and set $v_{j+1}(t)=\max_s(v_j(s)+M_{s,t})$. These transitions count the common interface only once. Because there are no cross-copy APs, compatible local independent sets give precisely the global independent sets. After three copies, $v_3=(16,17,17,17,16,17,17)$, giving $h(A)=17$.
+
+As a second check, the supplied C++ distance backtracker counts 24,638 size-17 Sidon subsets and zero size-18 subsets; by heredity there are no larger ones. This does not rely on the transfer table. The witness and both checkers are supplied.\end{proof}
+\begin{table}[htbp]\centering
+\begin{tabular}{c|rrrrrrr}\toprule
+$s\backslash t$&0&1&2&3&4&5&6\\\midrule
+0&4&5&5&5&5&6&6\\1&4&5&5&5&4&5&5\\2&4&5&5&5&4&5&5\\3&4&5&5&5&4&5&5\\4&4&5&5&5&5&6&6\\5&4&5&5&5&4&5&5\\6&4&5&5&5&4&5&5\\\bottomrule
+\end{tabular}
+\caption{Transfer matrix for the 12-point piece. Bit $i$ represents position $i$ in the ordered interface, beginning at zero.}\label{tab:transfer}
+\end{table}
+
+\section{Finite exclusions by maximum-degree peeling}
+\begin{theorem}[Computer-assisted reproductions]\label{thm:finite}
+$f(16)=10$, $f(18)=11$, $f(20)=12$, and $f(22)=13$.
+\end{theorem}
+The same exclusions are reported in an independent public project \cite{Fortunto}; we make no priority claim for them. Our classification gives abstract hypergraph exclusions at 20 and 22 vertices without using \eqref{eq:hy}.
+
+\paragraph{Reduction.} To exclude $\tau\ge t$ with $m\le n-2$, it suffices to exclude $\tau=t$ over all $m\le n-2$: deleting a single edge reduces $\tau$ by at most one. Delete a maximum-degree vertex as long as its degree is at least three. The removal degrees $d_1\ge\cdots\ge d_a\ge3$ give a bottom $B$ of maximum degree at most two, with $n-a$ vertices including isolates and $M=m-\sum_i d_i$ edges. Since deleting a vertex reduces $\tau$ by at most one, $\tau(B)\ge t-a$.
+
+The intersection graph $L_B$ of the bottom edges is simple and subcubic. Every edge of $L_B$ represents one shared vertex of $B$, so the nonisolated vertex count of $B$ is $3M-|E(L_B)|$. Moreover $\tau(B)=M-\nu(L_B)$, where $\nu$ denotes maximum matching size: pair bottom edges by a matching and cover each remaining edge once; conversely assign each bottom edge to a point of a minimum transversal, and the points assigned two edges give a matching. Hence
+\[
+\nu(L_B)\le M-t+a,\qquad |E(L_B)|\ge3M-n+a.
+\]
+Tutte--Berge gives a set $S$ of $s$ vertices with at least $M-2k+s$ odd components in $L_B-S$ when $\nu(L_B)\le k$. For component sizes $c_i$, the edge count is bounded by $3s+\sum_i\min\{\binom{c_i}{2},\lfloor3c_i/2\rfloor\}$. Exhausting admissible partitions and barriers bounds the possible bottom graphs. Each bottom intersection graph uniquely determines its hypergraph: add one shared point per graph edge, fill each hyperedge with private points, and retain the required isolates.
+
+\paragraph{Reconstruction.} Reinsert the peeled vertices in reverse order. A new vertex of degree $d$ is attached via $d$ disjoint pairs of old vertices; no pair may already lie in an edge, and all endpoints have current degree at most $d-1$. These are necessary because the removed vertex had maximum degree. Rebuilding tries every such attachment, retaining only the necessary transversal counts, linearity and $F_7$-freeness, and identifies isomorphic states. An attachment raises the transversal number by at most one, and raises it exactly when no minimum transversal of the current hypergraph meets all pairs of the new star. Thus the procedure is exhaustive, not a heuristic coordinate search.
+
+\begin{table}[htbp]\centering
+\begin{tabular}{rrrrl}\toprule
+$n$&$t$&Abstract classes&Sparse survivors&$f(n)$\\\midrule
+16&7&7&0&10\\18&8&3&0&11\\20&9&0&0&12\\22&10&0&0&13\\\bottomrule
+\end{tabular}
+\caption{Complete reconstruction at $\tau=t$, all $m\le n-2$.}\label{tab:finite}
+\end{table}
+The outputs are in Table~\ref{tab:finite}. At $n=16,18$ each abstract survivor contains $k$ edges supported on fewer than $k+2$ points, and cannot be a progression hypergraph. For $n=20,22$ no linear $F_7$-free hypergraph with the target transversal exists. Explicit upper-bound witnesses for all four values are supplied and checked directly. The earlier two implementations of the reconstruction agreed, and the independent audit regenerated all 16 bottom-graph catalogues. The current release freshly rebuilt and replayed the first implementation for all four sizes and matched the original lists byte for byte. These are exact computational classifications, not formal proof-assistant certificates. See \texttt{finite\_classification/} and \texttt{logs/finite\_replay/}.
+
+\begin{proposition}
+If $A$ is a $(4,5)$-set with $h(A)/|A|<5/9$, then $|A|\ge29$.
+\end{proposition}
+\begin{proof}
+The case $n=1$ is immediate. Comparing the rounded bound \eqref{eq:hy} to $5n/9$ for $2\le n\le28$ leaves only $n=20,22$ as possible strict improvements. Theorem~\ref{thm:finite} excludes both. This is a finite size restriction, not an asymptotic lower-bound improvement.
+\end{proof}
+
+\section{An integer diameter bound}
+Call a $(4,5)$-set of $n\ge2$ points \emph{saturated} when it has $m=n-2$ progressions.
+\begin{theorem}\label{thm:diam}
+Every saturated $(4,5)$-set is affinely equivalent to an integer set with minimum zero and diameter at most $2^{n-2}$.
+\end{theorem}
+\begin{proof}
+Order the points and affinely normalize the extremes to zero and one. Every interior point $x_i$ is the midpoint of exactly one AP, $2x_i=x_{a_i}+x_{c_i}$ with $a_i<i<c_i$. Let $M$ be the coefficient matrix on the $m=n-2$ interior variables. For the homogeneous boundary-zero system a positive maximum cannot occur: take the least index attaining that maximum, and the averaging equation forces its smaller endpoint to attain the same maximum. Applying the same argument to the negative gives uniqueness. Thus $M$ is nonsingular.
+
+Write each row as $(e_i-e_{a_i})+(e_i-e_{c_i})$, omitting basis vectors at the boundary. Expand $\det M$ multilinearly, choosing one endpoint in every row. If the directed map from interior indices to their chosen endpoints contains a cycle, the rows along that cycle sum to zero. Otherwise each path reaches a boundary; a topological ordering gives a triangular matrix with diagonal one. Consequently every summand is zero or one, and
+\[
+1\le D=\det M\le 2^m.
+\]
+The boundary terms are integers. Cramer's rule implies $D x_i\in\mathbb Z$ for every point; the scaled set lies in $[0,D]$. For $n=2$ this holds directly.
+\end{proof}
+The same nonsingularity argument works with all non-midpoints fixed for nonsaturated sets. The determinant argument is elementary and related to directed-forest determinant expansions; novelty of this specialization is not asserted. The bound is a completeness domain, not an efficient exhaustive-search algorithm.
+
+A further useful restriction from \eqref{eq:hy} is local: for $U\subseteq V(H)$, let $e(U)$ count edges meeting $U$, and $i(U)$ count isolated vertices of $H-U$ (including any originally isolated vertices outside $U$). With $s=5n+3m-17\tau(H)$,
+\[
+3e(U)+5i(U)-12|U|\le s.
+\]
+Indeed, $\tau(H)\le |U|+\tau(H-U)$, and applying the published inequality to $H-U$ after removing its isolates proves the claim. Neither this restriction nor the diameter bound is used as an unproved pruning rule in Theorem~\ref{thm:finite}.
+
+\section{A complete forbidden-configuration census through eight edges}
+\begin{theorem}[Computer-assisted classification]\label{thm:census}
+A finite linear 3-uniform hypergraph with at most eight edges embeds as a (not necessarily induced) subhypergraph of the progression hypergraph of a $(4,5)$-set if and only if it contains none of the 17 configurations in Table~\ref{tab:forbidden}, up to isomorphism. Each configuration is minimal under edge deletion (irrelevant isolates may be retained or removed).
+\end{theorem}
+\paragraph{Exact test.} A $(4,5)$-set is equivalently a weak Sidon set whose AP hypergraph is linear. A weak Sidon set has all sums of distinct points different. To see the equivalence, a repeated distance between disjoint pairs yields equality of two distinct pair sums, which in turn yields two distance coincidences on the four points. A repeated distance between pairs sharing a point corresponds to an AP. Under weak Sidon, a four-set has at most one distance coincidence exactly when distinct APs cannot share two points.
+
+For a fixed midpoint selection in the prescribed edges, impose the rational homogeneous equations $x_a+x_c-2x_b=0$ for each edge with midpoint $b$. Let $W$ be the resulting solution space. A selection with repeated midpoints is impossible in a weak Sidon set. Among the other selections, test whether (i) any point difference is identically zero on $W$, (ii) any equality of two distinct unordered sums of distinct points is forced on $W$, or (iii) the APs forced on $W$ contain two distinct triples sharing two points. If any test fails, no point of $W$ realizes the prescribed subhypergraph. Otherwise choose a rational point of $W$ outside the finitely many proper hyperplanes corresponding to additional point, sum and AP equalities. Such a choice exists because a finite union of proper subspaces cannot cover a rational vector space. The resulting coordinates, after integer scaling, realize the configuration in a $(4,5)$-set. Extra APs are allowed in this subhypergraph test; they are checked for linearity. The implementation enumerates every midpoint assignment, uses exact rational Gaussian elimination and verifies explicit witnesses from the literal four-point condition.
+
+\paragraph{Completeness and independent verification.} It suffices to enumerate connected configurations without isolates. Disjoint unions of realizable configurations are realizable: place their coordinate realizations in independent rational coordinate spaces with separate component tags, and choose a generic rational linear projection preserving the relevant nonzero forms. The tags prevent cross-component APs and spurious distinct pair-sum equalities. Isolated points can also be placed generically. Every connected hypergraph with at least two edges has an edge whose removal leaves the remaining nonempty edges connected, since the intersection graph has a non-cut vertex. Therefore, starting with one triple, adjoining an edge meeting one, two or three old vertices, using fresh vertices for the remaining positions, and rejecting nonlinear extensions generates every connected class. Canonicalization of the original enumeration acts on vertex labels. The fresh independent implementation uses the dual incidence masks: label the $m$ edges, encode each vertex by the subset of edges incident to it, and minimize the sorted multiset of masks over edge permutations within invariant color classes. Equality of these forms is equivalent to hypergraph isomorphism. Isomorphism-invariant refinement orders the cells, so no relevant permutation is lost. This is a different canonicalizer, not merely a rerun of the original one.
+
+\begin{table}[htbp]\centering
+\begin{tabular}{rrrrr}\toprule
+Edges&Connected classes&Explicit positive certificates&Negative&Minimal negative\\\midrule
+1&1&1&0&0\\2&1&1&0&0\\3&3&3&0&0\\4&10&10&0&0\\5&37&36&1&1\\6&209&203&6&3\\7&1513&1474&39&2\\8&14843&14487&356&11\\\midrule
+Total&16617&16215&402&17\\\bottomrule
+\end{tabular}
+\caption{Independent census and literal verification of every supplied positive realization.}\label{tab:counts}
+\end{table}
+The independent generator recovered exactly the full original catalogue (set equality of canonical forms at each level, not just matching counts). All 16,215 positive certificates were freshly verified: distinct integer coordinates, every prescribed progression present, and every four-point subset satisfying the distance condition. A negative candidate is minimal when each single-edge deletion decomposes into components with positive certificates. Induction on the edge count proves that every remaining unlisted positive class or negative class is resolved: every class without a positive witness either is a minimal negative candidate or has a smaller negative component after one-edge deletion. All 17 minimal candidates were freshly ruled out by exact rational midpoint enumeration; every single-edge deletion was also explicitly realized and verified. This establishes the classification in the claimed range. Nine of the 17 are sparse, so they cannot be excluded merely by counting edges and vertices.
+
+\begin{table}[htbp]\centering\small
+\begin{tabular}{rrcl}\toprule
+Edges&Vertices&Sparse?&Triples (letters are vertices)\\\midrule
+5&7&yes&\texttt{ace bdf abg cdg efg}\\
+6&9&yes&\texttt{abc adg beh cfi def ghi}\\
+6&8&yes&\texttt{abe acf bdf ceg deh fgh}\\
+6&7&no&\texttt{acf ade bce bdf cdg efg}\\
+7&9&yes&\texttt{adi beh cfg deg dfh efi ghi}\\
+7&10&yes&\texttt{abc adf beh cgi dej fgj hij}\\
+8&10&yes&\texttt{aej beh cfh dfi dgh egi fgj hij}\\
+8&10&yes&\texttt{abh acg bdg cdh efh egi fgj hij}\\
+8&9&no&\texttt{abd aci beh cfg deg dfh efi ghi}\\
+8&9&no&\texttt{abd aeg beh cdi cfg dfh efi ghi}\\
+8&9&no&\texttt{abi adg beg ceh dfh cdi efi ghi}\\
+8&9&no&\texttt{aci abh bfg deg ceh dfh efi ghi}\\
+8&10&yes&\texttt{abc efh adg bdi cdj egi fgj hij}\\
+8&10&yes&\texttt{abc dfh aeg bej cgi dei fgj hij}\\
+8&9&no&\texttt{abi cdi aeg beh cfg dfh efi ghi}\\
+8&9&no&\texttt{abh ace adi beg cfg dfh efi ghi}\\
+8&9&no&\texttt{adg bcf beg dfh abi cdi efi ghi}\\\bottomrule
+\end{tabular}
+\caption{The independently regenerated minimal forbidden configurations. Sparse means that every $k\ge1$ edges span at least $k+2$ vertices. The first row is isomorphic to the previously known $F_7$. The second is the $3\times3$ grid hypergraph.}\label{tab:forbidden}
+\end{table}
+
+\section{Scope, novelty and reproducibility}
+The public optimization-constants page \cite{Tao} records the earlier finite examples and unsuccessful search at $n=30$. The independent repository \cite{Fortunto} reports overlapping finite exclusions and nine realizable 14-point hypergraph types. We found no earlier explicit statement of $f(30)=17$ or this complete eight-edge catalogue in our targeted search, but did not establish exhaustive bibliographic priority. In particular the full historical literature on small forbidden configurations was not exhaustively inspected, and individual configurations may already be known. The catalogue, short construction certificate and general reductions are the main focus of this release. We do not include the 14-point affine census as a theorem here, since its full independent realization replay remains outstanding.
+
+The separate 29- and 31-point searches are incomplete and are not used in any proof in this note. Neither the best reported upper bound $5/9$ nor the published lower bound $9/17$ is improved here. The natural next question is whether the additional small forbidden configurations can sharpen the universal transversal estimate.
+
+\paragraph{Reproducibility.} Start with \texttt{README.md}. The command \texttt{python3 verification/verify30.py} is a short standalone exact checker. The C++17 census and literal-distance programs and the rational forbidden-configuration checker are fully included, along with inputs and logs. The finite reconstruction source, original logs and earlier independent bottom-catalogue audit are provided separately. The exact positive results rely on ordinary integer/rational arithmetic, not numerical optimization tolerances. The full computer-assisted conclusions are subject to code correctness and outside review.
+
+\paragraph{AI and authorship disclosure.} The human research director selected problems, set objectives and relayed research artifacts. ChatGPT (OpenAI) and Claude (Anthropic) developed mathematical arguments, programs, computations and adversarial reviews. Claude supplied the 30-point witness, the peeling/reconstruction method and the initial forbidden catalogue. ChatGPT independently checked the witness, derived the determinant bound, audited the enumeration and generated the fresh dual-incidence completeness and literal-certificate checks. This note is AI-prepared for human review; cross-model agreement is not human peer review. The creator should verify the attribution, references, rights and scientific content before public submission.
+
+\begin{thebibliography}{9}\small
+\bibitem{GL} A. Gy\'arf\'as and J. Lehel, Linear sets with five distinct differences among any four elements, \emph{J. Combin. Theory Ser. B} 64 (1995), 108--118. \url{https://doi.org/10.1006/jctb.1995.1028}.
+\bibitem{HY} M. A. Henning and A. Yeo, Affine planes and transversals in 3-uniform linear hypergraphs, \emph{Graphs Combin.} 37 (2021), 867--890. Theorem 7, as stated in \cite{MT}, Theorem 5.3.
+\bibitem{MT} J. Ma and Q. Tang, Largest Sidon subsets in weak Sidon sets, arXiv:2602.23282v2 (2026). \url{https://arxiv.org/abs/2602.23282v2}.
+\bibitem{October} Erd\H{o}s Problem a Day, reader submission and computational review on problem 757, October 2026. \url{https://www.erdosproblemaday.com/day/757-reader-five-ninths-refereed}.
+\bibitem{Tao} T. Tao, Optimization Constants in Mathematics, entry $C_{5b}$ (including S. Kannan's finite certificates). \url{https://teorth.github.io/optimizationproblems/constants/5b.html}.
+\bibitem{Fortunto} Public repository, \texttt{fortunto2/erdos-757-sidon45}, overlapping finite computational results. \url{https://github.com/fortunto2/erdos-757-sidon45}.
+\bibitem{Bloom} T. F. Bloom, Erd\H{o}s Problem \#757. \url{https://www.erdosproblems.com/757}.
+\end{thebibliography}
+\end{document}

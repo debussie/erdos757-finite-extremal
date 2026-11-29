@@ -1,0 +1,5 @@
+# Redistribution and attribution — review before publication
+
+The release contains AI-generated research text, code, integer data, computations and historical collaborator output. References to the literature are links/citations; no copyrighted third-party papers or external solver binaries are intentionally redistributed. Python/C++ standard library and optional NetworkX/SciPy are dependencies, not bundled libraries. The original Claude Round 3 research archive is included as historical provenance, not as a blanket claim of verification.
+
+No blanket license is granted by this preparation step. The depositor should verify attribution, authorship, redistribution permission, provider terms, and any third-party source notices. If the depositor has the necessary rights, CC BY 4.0 for original research text/data and MIT for original code are reasonable choices; preserve any upstream notices separately. Do not imply human peer review or mathematical priority. Review source/logs for personal and employer-confidential information before public upload.
